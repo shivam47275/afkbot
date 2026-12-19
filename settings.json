@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "abhi47275bot",
+    "username": "abhi47275",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "copyapplemc.play.hosting",
+    "ip": "no-one-4184.play.hosting",
     "port":  25565,
     "version": "1.20.11",
     "try-creative": false
@@ -19,7 +19,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
+      "enabled": false,
       "password": "DarkZyroxback"
     },
     "anti-afk": {
